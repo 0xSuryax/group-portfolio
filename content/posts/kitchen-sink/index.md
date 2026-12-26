@@ -15,6 +15,11 @@ Compare this page with its source, `content/posts/kitchen-sink/index.md`. Text i
 
 ![A dark square on a light background](figure.png "The text in quotes becomes the caption. `Markdown` works in it.")
 
+Images in one paragraph sit side by side, under the last caption:
+
+![The same dark square, first](figure.png)
+![The same dark square, second](figure.png "Two images, one caption.")
+
 ## Video and audio
 
 Same syntax. The file extension decides the player.
@@ -48,6 +53,16 @@ Pull lines from a real source file, so the post cannot drift from the code. [Dow
 ```c file=cpuid.c lines=5-19 mark=7
 ```
 
+### Long code
+
+Closed until the reader clicks the name, with line numbers.
+
+```c title="The whole of cpuid.c" file=cpuid.c numbers fold
+```
+
+```c file=cpuid.c lines=5-12 numbers mark=3
+```
+
 ### Diffs
 
 ```diff
@@ -62,7 +77,27 @@ Pull lines from a real source file, so the post cannot drift from the code. [Dow
 | 0    | EBX      | Vendor string, bytes 0 to 3 |
 | 0    | EDX      | Vendor string, bytes 4 to 7 |
 
-> Blockquotes work for notes and warnings.
+> A plain quote.
+
+## Boxes
+
+> [!NOTE] Page Attribute Table
+> Extra detail that is worth knowing. The text after the kind is the title.
+
+> [!TIP]
+> A better or easier way to do something.
+
+> [!IMPORTANT]
+> Something the reader must know to follow along.
+
+> [!WARNING] Possible incompatibility
+> Something that can go wrong. *Markdown*, `code` and [links](/projects/index.md) work in all of them.
+
+> [!CAUTION]
+> Something that can do damage.
+
+> [!CHALLENGE]
+> An exercise for the reader.
 
 <details>
 <summary>Raw HTML works too</summary>
