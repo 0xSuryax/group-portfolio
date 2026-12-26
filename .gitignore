@@ -1,0 +1,9 @@
+public/
+.preview/
+.build-*/
+.cache/
+.DS_Store
+# The generator has its own repository: https://github.com/0xSuryax/unclank
+/unclank/
+# Original avatars; the site uses the copies in content/members/
+/*avatar.*

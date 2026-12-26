@@ -1,0 +1,7 @@
+#!/bin/sh
+# Runs unclank on this site: the copy in unclank/ if there is one, or else the installed program.
+cd "$(dirname "$0")" || exit 1
+tool=unclank/target/release/unclank
+[ -x "$tool" ] || tool=unclank
+command -v "$tool" >/dev/null || { echo "Install unclank first: https://unclank.mintlify.site/installation" >&2; exit 1; }
+exec "$tool" "$@"
